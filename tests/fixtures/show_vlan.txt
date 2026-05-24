@@ -1,0 +1,5 @@
+VLAN  Name                Status   Ports
+1     default             active   GigaEthernet0/1, GigaEthernet0/2
+10    mgmt                active   GigaEthernet0/3
+200   customer-residential active  GigaEthernet0/4, GigaEthernet0/5, GigaEthernet0/6
+300   customer-business   active   GigaEthernet0/7

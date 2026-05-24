@@ -1,0 +1,13 @@
+Value Filldown VLAN_ID (\d+)
+Value Filldown NAME (\S+)
+Value Filldown STATUS (\S+)
+Value List PORTS (\S+(?:/\S+)?)
+
+Start
+  ^VLAN\s+Name\s+Status\s+Ports -> Vlans
+  ^Vlan\s+Name\s+Status\s+Ports -> Vlans
+
+Vlans
+  ^${VLAN_ID}\s+${NAME}\s+${STATUS}\s+${PORTS}\s*$$ -> Record
+  ^\s+${PORTS}\s*$$
+  ^\s*$$ -> Record

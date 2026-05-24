@@ -1,0 +1,8 @@
+BDCOM(tm) Software, Version 2.9.0B
+ Copyright (c) BDCOM Communications (China) Ltd.
+
+System uptime is 4 weeks, 1 day, 14 hours, 25 minutes
+Hardware Model: S2928C
+Hardware Version: 1.0
+Serial Number: BD2928C12345
+MAC Address: 0011.2233.4455

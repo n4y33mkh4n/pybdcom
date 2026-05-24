@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# Captured real-device output that may contain customer data
+tests/fixtures/show_running_config.txt
+tests/fixtures/show_ip_arp.txt
+tests/fixtures/show_mac_address_table.txt

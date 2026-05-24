@@ -1,0 +1,9 @@
+Value INTERFACE (\S+)
+Value IP_ADDRESS (\S+|unassigned)
+Value STATUS (\S+(?:\s\S+)?)
+Value PROTOCOL (up|down|administratively down)
+Value DESCRIPTION (.*?)
+
+Start
+  ^Interface\s+IP-Address\s+OK\?\s+Method\s+Status\s+Protocol -> Continue
+  ^${INTERFACE}\s+${IP_ADDRESS}\s+\S+\s+\S+\s+${STATUS}\s+${PROTOCOL}\s*${DESCRIPTION} -> Record

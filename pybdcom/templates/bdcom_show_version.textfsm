@@ -1,0 +1,15 @@
+Value VERSION (\S+)
+Value BUILD (\d+)
+Value MODEL (\S+)
+Value HW_VERSION (\S+)
+Value SERIAL (\S+)
+Value MAC (\S+)
+Value UPTIME (.+?)
+
+Start
+  ^BDCOM\(tm\) Software,? Version ${VERSION} Build ${BUILD}
+  ^[Ss]ystem [Uu]ptime is ${UPTIME}\s*$
+  ^[Hh]ardware [Mm]odel:\s+${MODEL}\s*$
+  ^[Hh]ardware [Vv]ersion:\s+${HW_VERSION}\s*$
+  ^[Ss]erial [Nn]umber:\s+${SERIAL}\s*$
+  ^MAC [Aa]ddress:\s+${MAC}\s*$ -> Record

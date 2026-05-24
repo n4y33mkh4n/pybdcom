@@ -1,0 +1,6 @@
+Interface              IP-Address      OK?  Method  Status                  Protocol
+GigaEthernet0/1        unassigned      YES  unset   up                      up        uplink-to-core
+GigaEthernet0/2        unassigned      YES  unset   up                      up        customer-vlan-200
+GigaEthernet0/3        unassigned      YES  unset   administratively down   down
+GigaEthernet0/4        unassigned      YES  unset   down                    down
+VLAN1                  192.168.1.2     YES  manual  up                      up        management
